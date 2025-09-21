@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex1_7</title>
+</head>
+<body>
+    <script>
+        // Recebe o valor do jantar
+        let valorDoJantar = Number(prompt(`Valor do Jantar: `));
+        // Recebe a taxa cobrada do garcon
+        let taxadoGarcon = Number(prompt(`Valor Taxa: `));
+
+        // Faz o calculo da taxa
+        let valorPago = valorDoJantar + (valorDoJantar * (taxadoGarcon / 100));
+
+        // Informa o valor total a se pagar
+        alert(`O valor total é: R$${valorPago.toFixed(2)}`);
+    </script>
+</body>
+</html>

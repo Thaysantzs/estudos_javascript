@@ -1,0 +1,27 @@
+body{
+    margin: 100px;
+}
+
+.corpo{
+    display: flex;
+}
+
+.imagem, img{
+    width: 700px;
+    height: 500px;
+}
+
+form{
+    width: 700px;
+    height: 500px;
+}
+
+.form, p, h1, h3{
+    font-family: Helvetica;
+    font-weight: 300;
+    margin: 20px;
+}
+
+.oculto{
+    display: none;
+}

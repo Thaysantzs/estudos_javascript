@@ -1,0 +1,23 @@
+div{
+    width: 1300px;
+    display: flex;
+    margin: 150px auto;
+}
+
+h1{
+    border-bottom:2px solid rgb(0, 0, 0) ;
+}
+
+.form, p, h1, h3{
+    font-family: Helvetica;
+    font-weight: 300;
+    margin: 20px;
+}
+
+.oculta{
+    display: none;
+}
+
+.detalhes{
+    width: 300px;
+}

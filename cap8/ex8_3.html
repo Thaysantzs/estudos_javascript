@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex8_3</title>
+</head>
+<body>
+    <script>
+        const calcularMedia = (...notas) =>{
+            const num = notas.length // notas é um array
+            if(num == 0){
+                console.log("Informe, no mínimo, uma nota");
+                return
+            }
+            let soma = 0; // vai acumular a soma das notas
+            for(const nota of notas){
+                soma += nota; // soma o valor dos argumentos
+            }
+            const media = soma / num; //calcula a media
+            console.log(`Média: ${media.toFixed(1)}`);
+        }
+        // exemplos de chamada de calcularMedia() com n de parâmetros diferentes
+        calcularMedia(6,7,8)
+    </script>
+</body>
+</html>

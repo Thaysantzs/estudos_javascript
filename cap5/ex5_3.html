@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num
+
+        do{
+            num = Number(prompt(`Número: `));
+
+            if(num == 0 || isNaN(num)){
+                alert(`Error.. Digite um número válido`);
+            }
+        }while(num == 0 || isNaN(num))
+
+        let saida = "";
+
+        for(let i = 1; i <= num; i++){
+            if(i % 2 == 0){
+                saida += i + " - ";
+            }
+        }
+
+        alert(saida.slice(0,-2))
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ex8_8/style.css">
+    <title>ex_8</title>
+</head>
+<body>
+    <div class="corpo">
+        <div class="imagem">
+            <img src="img/easset_upload_file24315_646666_e.png">
+        </div>
+
+        <form>
+            <h1>Veterinária Avenida</h1>
+
+            <p>Valor da Vacina:
+                <input type="number" id="inValor" required autofocus>
+            </p>
+
+            <p>Possui Convênio:
+                <input type="radio" name="convenio" id="rbSim" checked>Sim
+                <input type="radio" name="convenio" id="rbNao">Não
+            </p>
+
+            <p>Convênio: 
+                <select id="inConvenio" class="exibe">
+                    <option value="saude">Saúde Animal</option>
+                    <option value="amigo">Amigo dos Animais</option>
+                </select>
+            </p>
+            <p>
+                <input type="submit" value="Calcular Desconto">
+            </p>
+            <h3 id="outp1"></h3>
+        </form>
+    </div>
+    <script src="ex8_8.js"></script>
+</body>
+</html>

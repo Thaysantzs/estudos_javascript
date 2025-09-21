@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num
+        alert(`Digite (0) para Sair!`);
+
+        do{
+            num = Number(prompt(`Digite um número: `));
+
+            if(num == 0 || isNaN(num)){
+                const sair = confirm(`Confirmar Saida?`);
+                if(sair){
+                    break;
+                }
+                continue;
+            }
+
+            if(num % 2 == 0){
+                num = num * 2;
+                alert(num);
+            }else{
+                num = num * 3;
+                alert(num);
+            }
+
+        }while(true)
+
+        alert(`Fim Programa!`);
+    </script>
+</body>
+</html>
